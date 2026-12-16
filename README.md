@@ -18,6 +18,8 @@
 
 推荐通过 DeepSeek Harness 的 Plugin Manager 安装版本固定的 npm 包，不要手动编辑 Profile 的 `package.json` 或 `cordis.patch.yml`。
 
+本插件声明需要 DeepSeek Harness `^0.3.0-rc.2`（见 `package.json` 的 `engines.dsh`），使用 DSH 0.3 的 `ctx.tools.getAll(scope)` API。
+
 ### 从 npm 安装（推荐）
 
 发布到 npm 后，在 Plugin Manager 中使用：
@@ -35,7 +37,7 @@ https://registry.npmjs.org/
 生产环境建议固定明确版本，例如：
 
 ```text
-@ayui124/dsh-web-search-tools@1.0.9
+@ayui124/dsh-web-search-tools@1.1.0
 ```
 
 ### 从 Git Tag 安装
@@ -49,7 +51,7 @@ git+https://github.com/AYui124/dsh-web-search-tools.git#v<version>
 例如：
 
 ```text
-git+https://github.com/AYui124/dsh-web-search-tools.git#v1.0.9
+git+https://github.com/AYui124/dsh-web-search-tools.git#v1.1.0
 ```
 
 不要使用可移动的 `main` 分支作为生产安装源。升级时发布新版本和新 Tag，再通过 Plugin Manager 替换旧版本。安装完成后打开 `dsh-web-search-tools` 组件行的配置页面填写 Tavily 或 Brave Key。

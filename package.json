@@ -1,6 +1,6 @@
 {
   "name": "@ayui124/dsh-web-search-tools",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "description": "Tavily and Brave Search tools for DeepSeek Harness agents",
   "keywords": [
     "deepseek",
@@ -46,7 +46,8 @@
     "prepublishOnly": "npm run verify"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "dsh": "^0.3.0-rc.2"
   },
   "publishConfig": {
     "access": "public",

@@ -37,7 +37,7 @@ function harness({
     const agent = {
       ctx: {
         tools: {
-          schemas() {
+          getAll() {
             return agentToolNames.map(name => ({ name }))
           },
           restrict(filter) {
